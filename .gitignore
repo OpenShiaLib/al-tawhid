@@ -1,8 +1,19 @@
-# build outputs
+# ---- generated build outputs (regenerate with tools/) ----
+# extraction outputs are canonical and ARE tracked (content/)
+# site/ and pdf/ are produced from the shared org templates
+site/
+pdf/
+!pdf/.gitkeep
+
+# dependencies / caches
 node_modules/
 dist/
 .astro/
 .cache/
 *.log
 
-# keep sources tracked; content/site/pdf/locales will be tracked when created
+# gh CLI config for the dedicated GitHub account (contains an auth token)
+.gh/
+
+# OS noise
+.DS_Store
