@@ -17,3 +17,7 @@ dist/
 
 # OS noise
 .DS_Store
+
+# archived/invalid translation attempts (kept on disk, not in git)
+*.stale
+*.misaligned-*
