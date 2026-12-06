@@ -1,0 +1,802 @@
+version: 1
+scope: book:al-tawhid
+languages:
+- en
+- fa
+- ar
+- fr
+- es
+- pt
+- ru
+- zh
+- hi
+- ur
+status: DRAFT — review before promoting to glossary.yml
+generated_by: ai:opencode-go/qwen3.7-plus
+terms:
+- source: التوحید
+  kind: concept
+  note: Central doctrine of the entire book; must be uniform
+  render:
+    en: Tawhid
+    fa: توحید
+    ar: التوحيد
+    fr: Tawhid
+    es: Tawhid
+    pt: Tawhid
+    ru: Таухид
+    zh: 认主独一
+    hi: तौहीद
+    ur: توحید
+- source: التشبیه
+  kind: concept
+  note: Key theological term—anthropomorphism—repeatedly denied in the book
+  render:
+    en: Tashbih
+    fa: تشبیه
+    ar: التشبيه
+    fr: Tachbih
+    es: Tashbih
+    pt: Tashbih
+    ru: Ташбих
+    zh: 拟人论
+    hi: तश्बीह
+    ur: تشبیہ
+- source: الرؤیة
+  kind: concept
+  note: Beatific vision of God—major theological dispute topic
+  render:
+    en: Vision (of God)
+    fa: رؤیت
+    ar: الرؤية
+    fr: Vision (de Dieu)
+    es: Visión (de Dios)
+    pt: Visão (de Deus)
+    ru: Видение (Бога)
+    zh: 见主
+    hi: रुअयात
+    ur: رؤیت
+- source: العرش
+  kind: concept
+  note: Cosmological term—Throne—needs distinction from literal throne
+  render:
+    en: Throne
+    fa: عرش
+    ar: العرش
+    fr: Trône
+    es: Trono
+    pt: Trono
+    ru: Трон
+    zh: 阿尔什
+    hi: अर्श
+    ur: عرش
+- source: الکرسی
+  kind: concept
+  note: Cosmological term—Footstool—paired with Arsh
+  render:
+    en: Footstool
+    fa: کرسی
+    ar: الكرسي
+    fr: Marchepied
+    es: Escabel
+    pt: Escabelo
+    ru: Курси
+    zh: 库尔西
+    hi: कुर्सी
+    ur: کرسی
+- source: الاستطاعة
+  kind: concept
+  note: Technical term on human capacity/debate with Ash'arites
+  render:
+    en: Capacity (Istita'a)
+    fa: استطاعت
+    ar: الاستطاعة
+    fr: Capacité (Istitâ'a)
+    es: Capacidad (Istita'a)
+    pt: Capacidade (Istita'a)
+    ru: Иstitа'а
+    zh: 能力
+    hi: इस्तिताअत
+    ur: استطاعت
+- source: الأصلح
+  kind: concept
+  note: Theological principle—the most expedient for God to do
+  render:
+    en: The most expedient
+    fa: اصلح
+    ar: الأصلح
+    fr: Le meilleur (al-aslah)
+    es: Lo más conveniente
+    pt: O mais conveniente
+    ru: Наиболее совершенное
+    zh: 至善
+    hi: असलह
+    ur: اصلح
+- source: الغضب
+  kind: concept
+  note: Divine anger—must not imply emotional change in God
+  render:
+    en: Wrath
+    fa: غضب
+    ar: الغضب
+    fr: Courroux
+    es: Ira
+    pt: Ira
+    ru: Гнев
+    zh: 怒
+    hi: गज़ब
+    ur: غضب
+- source: الرضا
+  kind: concept
+  note: Divine satisfaction—paired with wrath and sakhat
+  render:
+    en: Satisfaction (Rida)
+    fa: رضا
+    ar: الرضا
+    fr: Satisfaction (Riḍā)
+    es: Satisfacción (Riḍā)
+    pt: Satisfação (Riḍā)
+    ru: Рида
+    zh: 喜悦
+    hi: रिज़ा
+    ur: رضا
+- source: السخط
+  kind: concept
+  note: Divine displeasure—must be rendered consistently with wrath
+  render:
+    en: Displeasure
+    fa: سخط
+    ar: السخط
+    fr: Mécontentement
+    es: Desagrado
+    pt: Desagrado
+    ru: Недовольство
+    zh: 谴怒
+    hi: सख़्त
+    ur: سخط
+- source: الإرادة
+  kind: concept
+  note: Divine will—key theological concept with nuanced meaning
+  render:
+    en: Will (Irada)
+    fa: اراده
+    ar: الإرادة
+    fr: Volonté (Irāda)
+    es: Voluntad (Irāda)
+    pt: Vontade (Irāda)
+    ru: Воля (Ирада)
+    zh: 意欲
+    hi: इरादा
+    ur: ارادہ
+- source: القضاء
+  kind: concept
+  note: Divine decree—paired with qadar, must stay consistent
+  render:
+    en: Decree (Qada')
+    fa: قضاء
+    ar: القضاء
+    fr: Décret (Qaḍāʾ)
+    es: Decreto (Qaḍāʾ)
+    pt: Decreto (Qaḍāʾ)
+    ru: Къада
+    zh: 判决
+    hi: क़ज़ा
+    ur: قضاء
+- source: القدر
+  kind: concept
+  note: Predestination—paired with qada', must stay consistent
+  render:
+    en: Predestination (Qadar)
+    fa: قدر
+    ar: القدر
+    fr: Prédestination (Qadar)
+    es: Predestinación (Qadar)
+    pt: Predestinação (Qadar)
+    ru: Къадар
+    zh: 前定
+    hi: क़दर
+    ur: قدر
+- source: الغیب
+  kind: concept
+  note: The unseen realm—contrasted with shahada, recurring
+  render:
+    en: The Unseen
+    fa: غیب
+    ar: الغيب
+    fr: L'Invisible
+    es: Lo Oculto
+    pt: O Invisível
+    ru: Сокрытое
+    zh: 幽玄
+    hi: ग़ैब
+    ur: غیب
+- source: الشهادة
+  kind: concept
+  note: The witnessed realm—paired with ghayb
+  render:
+    en: The Witnessed
+    fa: شهادت
+    ar: الشهادة
+    fr: Le Visible
+    es: Lo Manifiesto
+    pt: O Manifesto
+    ru: Явное
+    zh: 显现
+    hi: शहादत
+    ur: شہادت
+- source: حروف المعجم
+  kind: concept
+  note: Alphabet letters as first creation—unique theological concept
+  render:
+    en: Letters of the Alphabet
+    fa: حروف معجم
+    ar: حروف المعجم
+    fr: Lettres de l'alphabet
+    es: Letras del alfabeto
+    pt: Letras do alfabeto
+    ru: Буквы алфавита
+    zh: 字母
+    hi: हरूफ़-ए-मुअजम
+    ur: حروف معجم
+- source: البدیع
+  kind: concept
+  note: Novel/originate creation—used in divine context
+  render:
+    en: Novel Creation
+    fa: بدیع
+    ar: البدیع
+    fr: Création nouvelle
+    es: Creación original
+    pt: Criação original
+    ru: Новосозданное
+    zh: 独创
+    hi: बदीअ
+    ur: بدیع
+- source: الأوهام
+  kind: concept
+  note: Imagination/conjecture—used to deny imagining God
+  render:
+    en: Imagination
+    fa: اوهام
+    ar: الأوهام
+    fr: Imagination
+    es: Imaginación
+    pt: Imaginação
+    ru: Воображение
+    zh: 妄想
+    hi: अव्हाम
+    ur: اوہام
+- source: الأین
+  kind: concept
+  note: '''Where-ness''—philosophical term denied of God'
+  render:
+    en: Where-ness
+    fa: کجایی
+    ar: الأين
+    fr: Là-où
+    es: Dónde-idad
+    pt: Onde-idade
+    ru: Где-ность
+    zh: 方位
+    hi: अयन
+    ur: ایں
+- source: الکیف
+  kind: concept
+  note: '''How-ness''/modality—philosophical term denied of God'
+  render:
+    en: How-ness
+    fa: چگونگی
+    ar: الكيف
+    fr: Comment
+    es: Cómo-idad
+    pt: Como-idade
+    ru: Как-ность
+    zh: 性质
+    hi: कैफ़
+    ur: کیف
+- source: الکیفوفیة
+  kind: concept
+  note: Rare term for modality/quality—needs fixed rendering
+  render:
+    en: Modality
+    fa: کیفوفیت
+    ar: الكيوفية
+    fr: Modalité
+    es: Modalidad
+    pt: Modalidade
+    ru: Модальность
+    zh: 模态
+    hi: कैफ़ियत
+    ur: کیفوفیت
+- source: الصفات
+  kind: concept
+  note: Divine attributes—central theme, must be consistent
+  render:
+    en: Attributes
+    fa: صفات
+    ar: الصفات
+    fr: Attributs
+    es: Atributos
+    pt: Atributos
+    ru: Атрибуты
+    zh: 属性
+    hi: सिफ़ात
+    ur: صفات
+- source: المکان
+  kind: concept
+  note: Place/location—denied of God, philosophical term
+  render:
+    en: Place
+    fa: مکان
+    ar: المكان
+    fr: Lieu
+    es: Lugar
+    pt: Lugar
+    ru: Место
+    zh: 场所
+    hi: मकान
+    ur: مکان
+- source: الزمان
+  kind: concept
+  note: Time—denied of God, philosophical term
+  render:
+    en: Time
+    fa: زمان
+    ar: الزمان
+    fr: Temps
+    es: Tiempo
+    pt: Tempo
+    ru: Время
+    zh: 时间
+    hi: ज़माना
+    ur: زمان
+- source: الزیادة
+  kind: concept
+  note: Increase—denied of God with nuqsan
+  render:
+    en: Increase
+    fa: زیادت
+    ar: الزيادة
+    fr: Augmentation
+    es: Aumento
+    pt: Aumento
+    ru: Прибавление
+    zh: 增加
+    hi: ज़ियादा
+    ur: زیادت
+- source: النقصان
+  kind: concept
+  note: Decrease—denied of God, paired with ziyada
+  render:
+    en: Decrease
+    fa: نقصان
+    ar: النقصان
+    fr: Diminution
+    es: Disminución
+    pt: Diminuição
+    ru: Убавление
+    zh: 减少
+    hi: नук़्सान
+    ur: نقصان
+- source: الأولیة
+  kind: concept
+  note: Primordiality/beginninglessness—denied of having an end
+  render:
+    en: Primordiality
+    fa: اولیت
+    ar: الأولية
+    fr: Primordialité
+    es: Primordialidad
+    pt: Primordialidade
+    ru: Извечность
+    zh: 无始
+    hi: अव्वलियत
+    ur: اولیت
+- source: الآخریة
+  kind: concept
+  note: Ultimacy/endlessness—paired with awwaliyya
+  render:
+    en: Ultimacy
+    fa: آخریت
+    ar: الآخرة
+    fr: Ultimité
+    es: Ultimidad
+    pt: Ultimidade
+    ru: Бесконечность
+    zh: 无终
+    hi: आख़िरियत
+    ur: آخریت
+- source: الوصف
+  kind: concept
+  note: Description/attribute—used in 'wasf' of God vs. creation
+  render:
+    en: Description
+    fa: وصف
+    ar: الوصف
+    fr: Description
+    es: Descripción
+    pt: Descrição
+    ru: Описание
+    zh: 描述
+    hi: वस्फ़
+    ur: وصف
+- source: حجاب من نور
+  kind: concept
+  note: Veil of Light—specific theological image for divine barrier
+  render:
+    en: Veil of Light
+    fa: حجاب از نور
+    ar: حجاب من نور
+    fr: Voile de Lumière
+    es: Velo de Luz
+    pt: Véu de Luz
+    ru: Завеса из Света
+    zh: 光之帷幕
+    hi: नूर का हिजाब
+    ur: حجاب من نور
+- source: الخالق
+  kind: concept
+  note: The Creator—must remain consistent, not 'maker'
+  render:
+    en: The Creator
+    fa: خالق
+    ar: الخالق
+    fr: Le Créateur
+    es: El Creador
+    pt: O Criador
+    ru: Творец
+    zh: 造物主
+    hi: ख़ालिक़
+    ur: خالق
+- source: المخلوق
+  kind: concept
+  note: The created—paired with al-Khaliq, must stay consistent
+  render:
+    en: The Created
+    fa: مخلوق
+    ar: المخلوق
+    fr: Le créé
+    es: Lo creado
+    pt: O criado
+    ru: Сотворённое
+    zh: 被造物
+    hi: मख़्लूक़
+    ur: مخلوق
+- source: الشأن
+  kind: concept
+  note: Divine affair/matter—Qur'anic refrain context
+  render:
+    en: Affair
+    fa: شأن
+    ar: الشأن
+    fr: Affaire
+    es: Asunto
+    pt: Assunto
+    ru: Дело
+    zh: 事务
+    hi: शान
+    ur: شأن
+- source: المنافقون
+  kind: concept
+  note: Hypocrites—recurring theological and social term
+  render:
+    en: Hypocrites
+    fa: منافقان
+    ar: المنافقون
+    fr: Hypocrites
+    es: Hipócritas
+    pt: Hipócritas
+    ru: Лицемеры
+    zh: 伪信者
+    hi: मुनाफ़िक़
+    ur: منافقین
+- source: المؤمنون
+  kind: concept
+  note: Believers—recurring theological and social term
+  render:
+    en: Believers
+    fa: مؤمنان
+    ar: المؤمنون
+    fr: Croyants
+    es: Creyentes
+    pt: Crentes
+    ru: Верующие
+    zh: 信士
+    hi: मुमिन
+    ur: مؤمنین
+- source: عمرو بن عبید
+  kind: name
+  note: Historical theological figure—fixed transliteration
+  render:
+    en: Amr ibn Ubayd
+    fa: عمرو بن عبید
+    ar: عمرو بن عبید
+    fr: Amr ibn Ubayd
+    es: Amr ibn Ubayd
+    pt: Amr ibn Ubayd
+    ru: Амр ибн Убайд
+    zh: 阿穆尔·本·欧拜德
+    hi: अम्र इब्न उबैद
+    ur: عمرو بن عبید
+- source: جبرئیل
+  kind: name
+  note: Angel Gabriel—fixed transliteration across all contexts
+  render:
+    en: Gabriel
+    fa: جبرئیل
+    ar: جبرائيل
+    fr: Gabriel
+    es: Gabriel
+    pt: Gabriel
+    ru: Джабраил
+    zh: 吉卜利勒
+    hi: जिब्रील
+    ur: جبرائیل
+- source: أنس
+  kind: name
+  note: Narrator Anas—fixed transliteration
+  render:
+    en: Anas
+    fa: انس
+    ar: أنس
+    fr: Anas
+    es: Anas
+    pt: Anas
+    ru: Анас
+    zh: 艾奈斯
+    hi: अनस
+    ur: انس
+- source: أبو بصیر
+  kind: name
+  note: Narrator Abu Basir—fixed transliteration
+  render:
+    en: Abu Basir
+    fa: ابو بصیر
+    ar: أبو بصير
+    fr: Abou Basir
+    es: Abu Basir
+    pt: Abu Basir
+    ru: Абу Басир
+    zh: 艾布·巴齐尔
+    hi: अबू बसीर
+    ur: ابو بصیر
+- source: الحارث الأعور
+  kind: name
+  note: Narrator al-Harith al-A'war—fixed transliteration
+  render:
+    en: al-Harith al-A'war
+    fa: حارث اعور
+    ar: الحارث الأعور
+    fr: al-Harith al-A'war
+    es: al-Harith al-A'war
+    pt: al-Harith al-A'war
+    ru: аль-Харис аль-А'вар
+    zh: 哈里斯·艾尔沃尔
+    hi: हारिस अ'वार
+    ur: حارث اعور
+- source: رضی الله عنه
+  kind: formula
+  note: Honorific after companions' names—must be uniform
+  render:
+    en: may Allah be pleased with him
+    fa: خدا از او راضی باد
+    ar: رضي الله عنه
+    fr: qu'Allah l'agrée
+    es: que Allah esté complacido con él
+    pt: que Allah esteja satisfeito com ele
+    ru: да будет доволен им Аллах
+    zh: 愿主喜悦他
+    hi: अल्लाह उनसे राज़ी हो
+    ur: رضی اللہ عنہ
+- source: رحمه الله
+  kind: formula
+  note: Honorific after scholars' names—must be uniform
+  render:
+    en: may Allah have mercy on him
+    fa: خدا او را رحمت کند
+    ar: رحمه الله
+    fr: qu'Allah lui fasse miséricorde
+    es: que Allah le tenga misericordia
+    pt: que Allah tenha misericórdia dele
+    ru: да помилует его Аллах
+    zh: 愿主怜悯他
+    hi: अल्लाह उस पर रहम करे
+    ur: رحمہ اللہ
+- source: جل جلاله
+  kind: formula
+  note: Glorification formula—recurring after divine mentions
+  render:
+    en: Glory be to His Majesty
+    fa: جلال او بزرگ باد
+    ar: جل جلاله
+    fr: Gloire à Sa Majesté
+    es: Gloria a Su Majestad
+    pt: Glória à Sua Majestade
+    ru: Слава Его Величию
+    zh: 光荣归于祂的尊大
+    hi: उनकी शान को बुलंदी
+    ur: جل جلالہ
+- source: عز و جل
+  kind: formula
+  note: Divine honorific—Mighty and Majestic—very frequent
+  render:
+    en: Mighty and Majestic
+    fa: عز و جل
+    ar: عز وجل
+    fr: Puissant et Majestueux
+    es: Poderoso y Majestuoso
+    pt: Poderoso e Majestoso
+    ru: Всемогущий и Великий
+    zh: 尊大
+    hi: अज़्ज़ व जल्ल
+    ur: عزّوجل
+- source: تبارک و تعالی
+  kind: formula
+  note: Divine honorific—Blessed and Exalted—very frequent
+  render:
+    en: Blessed and Exalted
+    fa: تبارک و تعالی
+    ar: تبارك وتعالى
+    fr: Béni et Exalté
+    es: Bendito y Exaltado
+    pt: Abençoado e Exaltado
+    ru: Благословенный и Возвышенный
+    zh: 至尊
+    hi: तबारक व ताआला
+    ur: تبارک وتعالی
+- source: صلی الله علیه و آله
+  kind: formula
+  note: Prophetic blessing formula—must be uniform
+  render:
+    en: may Allah bless him and his family
+    fa: خدا بر او و خاندانش درود فرستد
+    ar: صلى الله عليه وآله
+    fr: qu'Allah le bénisse, lui et sa famille
+    es: que Allah lo bendiga a él y a su familia
+    pt: que Allah o abençoe e à sua família
+    ru: да благословит его и его семейство Аллах
+    zh: 愿主赐福他及其家属
+    hi: अल्लाह उन पर और उन की आल पर रहमत भेजे
+    ur: صلی اللہ علیہ و آلہ
+- source: جعلت فداک
+  kind: formula
+  note: Expression of devotion to Imam—recurring in hadith
+  render:
+    en: may I be sacrificed for you
+    fa: فدایت شوم
+    ar: جُعلت فداك
+    fr: que je sois sacrifié pour vous
+    es: que sea yo sacrificado por ti
+    pt: que eu seja sacrificado por ti
+    ru: да стану я выкупом за тебя
+    zh: 愿以我身为你赎
+    hi: मैं तुम पर कुर्बान
+    ur: میں تیرا فدایاں
+- source: الحمد لله
+  kind: refrain
+  note: Opening praise formula in the famous khutba
+  render:
+    en: Praise be to Allah
+    fa: ستایش خدای را
+    ar: الحمد لله
+    fr: Louange à Allah
+    es: Alabado sea Allah
+    pt: Louvado seja Allah
+    ru: Хвала Аллаху
+    zh: 一切赞颂全归真主
+    hi: सब तारीफ़ अल्लाह के लिए
+    ur: الحمد للہ
+- source: لم یلد و لم یولد
+  kind: refrain
+  note: Qur'anic refrain (112:3)—must be identical every time
+  render:
+    en: He begets not nor is He begotten
+    fa: نزاد و نزا
+    ar: لم يلد ولم يولد
+    fr: Il n'a pas engendré et n'a pas été engendré
+    es: No engendró ni fue engendrado
+    pt: Não gerou nem foi gerado
+    ru: Он не родил и не был рождён
+    zh: 他未生育，也未生育
+    hi: न जन्मा न जन्मा गया
+    ur: لم یلد ولم یولد
+- source: یَوْمَ یُکْشَفُ عَنْ ساقٍ
+  kind: refrain
+  note: Qur'anic verse (68:42)—chapter heading, must be consistent
+  render:
+    en: the Day the shin will be uncovered
+    fa: روزی که ساق پا کشف شود
+    ar: يوم يكشف عن ساق
+    fr: le Jour où la jambe sera découverte
+    es: el Día en que se descubra la espinilla
+    pt: o Dia em que a canela será descoberta
+    ru: в тот День, когда обнажится Голень
+    zh: 揭开小腿之日
+    hi: जिस दिन पिंडली खोली जाए
+    ur: جس دن ساق کھولی جائے
+- source: جَلَّ سَیِّدِی
+  kind: formula
+  note: Expression of glorifying one's Master/Imam—recurring in tawqi'
+  render:
+    en: Glory be to my Master
+    fa: جلال سرورم
+    ar: جل سيدي
+    fr: Gloire à mon Maître
+    es: Gloria a mi Señor
+    pt: Glória ao meu Senhor
+    ru: Слава моему Господину
+    zh: 光荣归于我的主人
+    hi: मेरे आका को महिमा
+    ur: جل سیدی
+- source: شبح
+  kind: concept
+  note: ghost/phantom — the term appears without the article
+  render:
+    en: Corporeal Form
+    fa: شبح
+    ar: الشبح
+    fr: Forme corporelle
+    es: Forma corpórea
+    pt: Forma corpórea
+    ru: Телесный образ
+    zh: 形体
+    hi: शबह
+    ur: شبح
+  variants:
+  - الشبح
+- source: زین العابدین
+  kind: concept
+  note: Imam al-Sajjad; the book usually names him زين العابدين
+  render:
+    en: Prostrators
+    fa: ساجدان
+    ar: سجّاد
+    fr: Prosternés
+    es: Postrados
+    pt: Prostrados
+    ru: Поклоняющиеся
+    zh: 叩头者
+    hi: सजदा करने वाले
+    ur: سجدہ کرنے والے
+  variants:
+  - سجاد
+  - العابد
+  - ابن الزین
+- source: أبو إسحاق
+  kind: name
+  note: transmitter; written السبيعي in the book
+  render:
+    en: Abu Ishaq al-Sabi'i
+    fa: ابو اسحاق سبیعی
+    ar: أبو إسحاق السبيعي
+    fr: Abou Ishaq al-Sabi'i
+    es: Abu Ishaq al-Sabi'i
+    pt: Abu Ishaq al-Sabi'i
+    ru: Абу Исхак ас-Саби'и
+    zh: 艾布·伊斯哈格·萨比伊
+    hi: अबू इसहाक़ सबीई
+    ur: ابو اسحاق سبیعی
+  variants:
+  - إسحاق السبيعي
+  - السبيعي
+  - أبو إسحاق السبيعي
+- source: سبخت
+  kind: title
+  note: the report of Sabaqt the Jew (a title in this book)
+  render:
+    en: Hadith of Sabkhat the Jew
+    fa: حدیث سبخت یهودی
+    ar: حديث سبخت اليهودي
+    fr: Hadith de Sabkhat le Juif
+    es: Hadiz de Sabkhat el Judío
+    pt: Hadith de Sabkhat o Judeu
+    ru: Хадис о Сабхат-иудее
+    zh: 犹太萨卜哈特圣训
+    hi: सबख़त यहूदी की हदीस
+    ur: حدیث سبخت یہودی
+  variants:
+  - حديث سبخت
+  - سبخت اليهودي
+  - الیهود
+review: 'reviewed 2026-12-06: sources aligned with how the book writes them; duplicates of collection-wide terms
+  are dropped at load time by glossary.load_merged()'
