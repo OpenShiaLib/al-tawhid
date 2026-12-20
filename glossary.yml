@@ -1,6 +1,8 @@
 version: 1
 scope: book:al-tawhid
 languages:
+- ja
+- id
 - en
 - fa
 - ar
@@ -28,6 +30,8 @@ terms:
     zh: 认主独一
     hi: तौहीद
     ur: توحید
+    ja: "タウヒード"
+    id: "tauhid"
 - source: التشبیه
   kind: concept
   note: Key theological term—anthropomorphism—repeatedly denied in the book
@@ -42,6 +46,8 @@ terms:
     zh: 拟人论
     hi: तश्बीह
     ur: تشبیہ
+    ja: "タシュビーフ"
+    id: "tasybih"
 - source: الرؤیة
   kind: concept
   note: Beatific vision of God—major theological dispute topic
@@ -56,6 +62,8 @@ terms:
     zh: 见主
     hi: रुअयात
     ur: رؤیت
+    ja: "神の幻視"
+    id: "pandangan (Allah)"
 - source: العرش
   kind: concept
   note: Cosmological term—Throne—needs distinction from literal throne
@@ -70,6 +78,8 @@ terms:
     zh: 阿尔什
     hi: अर्श
     ur: عرش
+    ja: "アルシュ（王座）"
+    id: "'Arsy"
 - source: الکرسی
   kind: concept
   note: Cosmological term—Footstool—paired with Arsh
@@ -84,6 +94,8 @@ terms:
     zh: 库尔西
     hi: कुर्सी
     ur: کرسی
+    ja: "クルスィー（足台）"
+    id: "Kursi"
 - source: الاستطاعة
   kind: concept
   note: Technical term on human capacity/debate with Ash'arites
@@ -98,6 +110,8 @@ terms:
     zh: 能力
     hi: इस्तिताअत
     ur: استطاعت
+    ja: "能力（イスターター）"
+    id: "Kemampuan (Istita'ah)"
 - source: الأصلح
   kind: concept
   note: Theological principle—the most expedient for God to do
@@ -112,6 +126,8 @@ terms:
     zh: 至善
     hi: असलह
     ur: اصلح
+    ja: "最善の選択"
+    id: "yang paling tepat"
 - source: الغضب
   kind: concept
   note: Divine anger—must not imply emotional change in God
@@ -126,6 +142,8 @@ terms:
     zh: 怒
     hi: गज़ब
     ur: غضب
+    ja: "怒り"
+    id: "murka"
 - source: الرضا
   kind: concept
   note: Divine satisfaction—paired with wrath and sakhat
@@ -140,6 +158,8 @@ terms:
     zh: 喜悦
     hi: रिज़ा
     ur: رضا
+    ja: "悦び（リダー）"
+    id: "keridaan (Rida)"
 - source: السخط
   kind: concept
   note: Divine displeasure—must be rendered consistently with wrath
@@ -154,6 +174,8 @@ terms:
     zh: 谴怒
     hi: सख़्त
     ur: سخط
+    ja: "不悦"
+    id: "ketidaksukaan"
 - source: الإرادة
   kind: concept
   note: Divine will—key theological concept with nuanced meaning
@@ -168,6 +190,8 @@ terms:
     zh: 意欲
     hi: इरादा
     ur: ارادہ
+    ja: "意欲（イラーダ）"
+    id: "kehendak (Irada)"
 - source: القضاء
   kind: concept
   note: Divine decree—paired with qadar, must stay consistent
@@ -182,6 +206,8 @@ terms:
     zh: 判决
     hi: क़ज़ा
     ur: قضاء
+    ja: "裁き（カダ）"
+    id: "ketetapan (Qada)"
 - source: القدر
   kind: concept
   note: Predestination—paired with qada', must stay consistent
@@ -196,6 +222,8 @@ terms:
     zh: 前定
     hi: क़दर
     ur: قدر
+    ja: "定め（カドル）"
+    id: "takdir (Qadar)"
 - source: الغیب
   kind: concept
   note: The unseen realm—contrasted with shahada, recurring
@@ -210,6 +238,8 @@ terms:
     zh: 幽玄
     hi: ग़ैब
     ur: غیب
+    ja: "不可視界"
+    id: "gaib"
 - source: الشهادة
   kind: concept
   note: The witnessed realm—paired with ghayb
@@ -224,6 +254,8 @@ terms:
     zh: 显现
     hi: शहादत
     ur: شہادت
+    ja: "顕現"
+    id: "yang tersaksikan"
 - source: حروف المعجم
   kind: concept
   note: Alphabet letters as first creation—unique theological concept
@@ -238,6 +270,8 @@ terms:
     zh: 字母
     hi: हरूफ़-ए-मुअजम
     ur: حروف معجم
+    ja: "字母"
+    id: "huruf alfabet"
 - source: البدیع
   kind: concept
   note: Novel/originate creation—used in divine context
@@ -252,6 +286,8 @@ terms:
     zh: 独创
     hi: बदीअ
     ur: بدیع
+    ja: "新しい創り"
+    id: "ciptaan baru"
 - source: الأوهام
   kind: concept
   note: Imagination/conjecture—used to deny imagining God
@@ -266,6 +302,8 @@ terms:
     zh: 妄想
     hi: अव्हाम
     ur: اوہام
+    ja: "想像"
+    id: "khayalan"
 - source: الأین
   kind: concept
   note: '''Where-ness''—philosophical term denied of God'
@@ -280,6 +318,8 @@ terms:
     zh: 方位
     hi: अयन
     ur: ایں
+    ja: "所在性"
+    id: "kedudukan (Ayn)"
 - source: الکیف
   kind: concept
   note: '''How-ness''/modality—philosophical term denied of God'
@@ -294,6 +334,8 @@ terms:
     zh: 性质
     hi: कैफ़
     ur: کیف
+    ja: "様态性"
+    id: "kesifatan (Kayf)"
 - source: الکیفوفیة
   kind: concept
   note: Rare term for modality/quality—needs fixed rendering
@@ -308,6 +350,8 @@ terms:
     zh: 模态
     hi: कैफ़ियत
     ur: کیفوفیت
+    ja: "様態論"
+    id: "modalitas (Kayfiyyah)"
 - source: الصفات
   kind: concept
   note: Divine attributes—central theme, must be consistent
@@ -322,6 +366,8 @@ terms:
     zh: 属性
     hi: सिफ़ात
     ur: صفات
+    ja: "属性"
+    id: "sifat"
 - source: المکان
   kind: concept
   note: Place/location—denied of God, philosophical term
@@ -336,6 +382,8 @@ terms:
     zh: 场所
     hi: मकान
     ur: مکان
+    ja: "場所"
+    id: "tempat"
 - source: الزمان
   kind: concept
   note: Time—denied of God, philosophical term
@@ -350,6 +398,8 @@ terms:
     zh: 时间
     hi: ज़माना
     ur: زمان
+    ja: "時間"
+    id: "waktu"
 - source: الزیادة
   kind: concept
   note: Increase—denied of God with nuqsan
@@ -364,6 +414,8 @@ terms:
     zh: 增加
     hi: ज़ियादा
     ur: زیادت
+    ja: "增加"
+    id: "penambahan"
 - source: النقصان
   kind: concept
   note: Decrease—denied of God, paired with ziyada
@@ -378,6 +430,8 @@ terms:
     zh: 减少
     hi: नук़्सान
     ur: نقصان
+    ja: "減少"
+    id: "pengurangan"
 - source: الأولیة
   kind: concept
   note: Primordiality/beginninglessness—denied of having an end
@@ -392,6 +446,8 @@ terms:
     zh: 无始
     hi: अव्वलियत
     ur: اولیت
+    ja: "始原性"
+    id: "sifat mula-mula"
 - source: الآخریة
   kind: concept
   note: Ultimacy/endlessness—paired with awwaliyya
@@ -406,6 +462,8 @@ terms:
     zh: 无终
     hi: आख़िरियत
     ur: آخریت
+    ja: "終末性"
+    id: "sifat akhir"
 - source: الوصف
   kind: concept
   note: Description/attribute—used in 'wasf' of God vs. creation
@@ -420,6 +478,8 @@ terms:
     zh: 描述
     hi: वस्फ़
     ur: وصف
+    ja: "記述"
+    id: "deskripsi"
 - source: حجاب من نور
   kind: concept
   note: Veil of Light—specific theological image for divine barrier
@@ -434,6 +494,8 @@ terms:
     zh: 光之帷幕
     hi: नूर का हिजाब
     ur: حجاب من نور
+    ja: "光の帳"
+    id: "tirai cahaya"
 - source: الخالق
   kind: concept
   note: The Creator—must remain consistent, not 'maker'
@@ -448,6 +510,8 @@ terms:
     zh: 造物主
     hi: ख़ालिक़
     ur: خالق
+    ja: "創り主"
+    id: "Pencipta"
 - source: المخلوق
   kind: concept
   note: The created—paired with al-Khaliq, must stay consistent
@@ -462,6 +526,8 @@ terms:
     zh: 被造物
     hi: मख़्लूक़
     ur: مخلوق
+    ja: "被造物"
+    id: "makhluk"
 - source: الشأن
   kind: concept
   note: Divine affair/matter—Qur'anic refrain context
@@ -476,6 +542,8 @@ terms:
     zh: 事务
     hi: शान
     ur: شأن
+    ja: "事柄"
+    id: "urusan"
 - source: المنافقون
   kind: concept
   note: Hypocrites—recurring theological and social term
@@ -490,6 +558,8 @@ terms:
     zh: 伪信者
     hi: मुनाफ़िक़
     ur: منافقین
+    ja: "偽善者"
+    id: "orang munafik"
 - source: المؤمنون
   kind: concept
   note: Believers—recurring theological and social term
@@ -504,6 +574,8 @@ terms:
     zh: 信士
     hi: मुमिन
     ur: مؤمنین
+    ja: "信者"
+    id: "orang mukmin"
 - source: عمرو بن عبید
   kind: name
   note: Historical theological figure—fixed transliteration
@@ -518,6 +590,8 @@ terms:
     zh: 阿穆尔·本·欧拜德
     hi: अम्र इब्न उबैद
     ur: عمرو بن عبید
+    ja: "アムル・イブン・ウバイド"
+    id: "Amr ibn Ubayd"
 - source: جبرئیل
   kind: name
   note: Angel Gabriel—fixed transliteration across all contexts
@@ -532,6 +606,8 @@ terms:
     zh: 吉卜利勒
     hi: जिब्रील
     ur: جبرائیل
+    ja: "ガブリエル（ジブリール）"
+    id: "Jibril"
 - source: أنس
   kind: name
   note: Narrator Anas—fixed transliteration
@@ -546,6 +622,8 @@ terms:
     zh: 艾奈斯
     hi: अनस
     ur: انس
+    ja: "アナス"
+    id: "Anas"
 - source: أبو بصیر
   kind: name
   note: Narrator Abu Basir—fixed transliteration
@@ -560,6 +638,8 @@ terms:
     zh: 艾布·巴齐尔
     hi: अबू बसीर
     ur: ابو بصیر
+    ja: "アブー・バシール"
+    id: "Abu Bashir"
 - source: الحارث الأعور
   kind: name
   note: Narrator al-Harith al-A'war—fixed transliteration
@@ -574,6 +654,8 @@ terms:
     zh: 哈里斯·艾尔沃尔
     hi: हारिस अ'वार
     ur: حارث اعور
+    ja: "アル＝ハーリス・アル＝アワール"
+    id: "al-Harits al-A'war"
 - source: رضی الله عنه
   kind: formula
   note: Honorific after companions' names—must be uniform
@@ -588,6 +670,8 @@ terms:
     zh: 愿主喜悦他
     hi: अल्लाह उनसे राज़ी हो
     ur: رضی اللہ عنہ
+    ja: "（神が彼を喜び給うように）"
+    id: "(semoga Allah meridainya)"
 - source: رحمه الله
   kind: formula
   note: Honorific after scholars' names—must be uniform
@@ -602,6 +686,8 @@ terms:
     zh: 愿主怜悯他
     hi: अल्लाह उस पर रहम करे
     ur: رحمہ اللہ
+    ja: "（神の慈悲あれ）"
+    id: "(semoga Allah merahmatinya)"
 - source: جل جلاله
   kind: formula
   note: Glorification formula—recurring after divine mentions
@@ -616,6 +702,8 @@ terms:
     zh: 光荣归于祂的尊大
     hi: उनकी शान को बुलंदी
     ur: جل جلالہ
+    ja: "（尊大にして栄光あれ）"
+    id: "(Maha Agung kemuliaan-Nya)"
 - source: عز و جل
   kind: formula
   note: Divine honorific—Mighty and Majestic—very frequent
@@ -630,6 +718,8 @@ terms:
     zh: 尊大
     hi: अज़्ज़ व जल्ल
     ur: عزّوجل
+    ja: "（全能にして尊大）"
+    id: "(Yang Maha Perkasa dan Maha Agung)"
 - source: تبارک و تعالی
   kind: formula
   note: Divine honorific—Blessed and Exalted—very frequent
@@ -644,6 +734,8 @@ terms:
     zh: 至尊
     hi: तबारक व ताआला
     ur: تبارک وتعالی
+    ja: "（祝福され尊ばれ）"
+    id: "(Maha Suci dan Maha Tinggi)"
 - source: صلی الله علیه و آله
   kind: formula
   note: Prophetic blessing formula—must be uniform
@@ -658,6 +750,8 @@ terms:
     zh: 愿主赐福他及其家属
     hi: अल्लाह उन पर और उन की आल पर रहमत भेजे
     ur: صلی اللہ علیہ و آلہ
+    ja: "（神の祝福と平安が彼とその家族に）"
+    id: "(semoga Allah melimpahkan salawat dan damai kepada beliau dan keluarganya)"
 - source: جعلت فداک
   kind: formula
   note: Expression of devotion to Imam—recurring in hadith
@@ -672,6 +766,8 @@ terms:
     zh: 愿以我身为你赎
     hi: मैं तुम पर कुर्बान
     ur: میں تیرا فدایاں
+    ja: "（我が身をあなたの贄に）"
+    id: "(semoga aku menjadi tebusanmu)"
 - source: الحمد لله
   kind: refrain
   note: Opening praise formula in the famous khutba
@@ -686,6 +782,8 @@ terms:
     zh: 一切赞颂全归真主
     hi: सब तारीफ़ अल्लाह के लिए
     ur: الحمد للہ
+    ja: "アッラーに一切の称賛を"
+    id: "Segala puji bagi Allah"
 - source: لم یلد و لم یولد
   kind: refrain
   note: Qur'anic refrain (112:3)—must be identical every time
@@ -700,6 +798,8 @@ terms:
     zh: 他未生育，也未生育
     hi: न जन्मा न जन्मा गया
     ur: لم یلد ولم یولد
+    ja: "生まず、生まれもせず"
+    id: "Dia tidak melahirkan dan tidak dilahirkan"
 - source: یَوْمَ یُکْشَفُ عَنْ ساقٍ
   kind: refrain
   note: Qur'anic verse (68:42)—chapter heading, must be consistent
@@ -714,6 +814,8 @@ terms:
     zh: 揭开小腿之日
     hi: जिस दिन पिंडली खोली जाए
     ur: جس دن ساق کھولی جائے
+    ja: "脚が現れる日"
+    id: "Hari ketika betis tersingkap"
 - source: جَلَّ سَیِّدِی
   kind: formula
   note: Expression of glorifying one's Master/Imam—recurring in tawqi'
@@ -728,6 +830,8 @@ terms:
     zh: 光荣归于我的主人
     hi: मेरे आका को महिमा
     ur: جل سیدی
+    ja: "（我が主の尊大さよ）"
+    id: "(Maha Agung Tuhanku)"
 - source: شبح
   kind: concept
   note: ghost/phantom — the term appears without the article
@@ -742,6 +846,8 @@ terms:
     zh: 形体
     hi: शबह
     ur: شبح
+    ja: "形体"
+    id: "rupa jasmani"
   variants:
   - الشبح
 - source: زین العابدین
@@ -758,6 +864,8 @@ terms:
     zh: 叩头者
     hi: सजदा करने वाले
     ur: سجدہ کرنے والے
+    ja: "額ずきの者ら"
+    id: "orang-orang yang bersujud"
   variants:
   - سجاد
   - العابد
@@ -776,6 +884,8 @@ terms:
     zh: 艾布·伊斯哈格·萨比伊
     hi: अबू इसहाक़ सबीई
     ur: ابو اسحاق سبیعی
+    ja: "アブー・イシャーク・アッ＝サビーアー"
+    id: "Abu Ishaq as-Sabi'i"
   variants:
   - إسحاق السبيعي
   - السبيعي
@@ -794,6 +904,8 @@ terms:
     zh: 犹太萨卜哈特圣训
     hi: सबख़त यहूदी की हदीस
     ur: حدیث سبخت یہودی
+    ja: "ユダヤ人サブハトのハディース"
+    id: "Hadis Sabkhat si Yahudi"
   variants:
   - حديث سبخت
   - سبخت اليهودي
